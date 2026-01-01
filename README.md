@@ -1,16 +1,23 @@
-## Hi there 👋
+👋 Hi, I'm a Python Backend Developer (Fresher)
 
-<!--
-**farooq1190/farooq1190** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m an entry-level Backend Developer focused on building backend systems using Python. 
+Currently working with Flask, REST APIs, SQL databases, and Git while strengthening my understanding of backend architecture and API-driven development.
 
-Here are some ideas to get you started:
+💻 Tech Stack
+- Python (Basics & Backend Logic)
+- Flask (REST API Development)
+- SQL (CRUD Operations, Basic Queries)
+- Git & GitHub
+- Basic understanding of backend workflows and deployment concepts
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Background
+I’m transitioning into backend development after 5+ years of experience in data-driven digital marketing. 
+This background helps me understand real-world business requirements, data handling, and performance-focused systems.
+
+🎯 Goals
+- Build clean and scalable backend APIs
+- Gain hands-on experience with production-level backend systems
+- Grow as a Python Backend / Flask Developer
+
+📌 Currently Looking For
+Entry-level Python Backend Developer / Flask Developer opportunities.
