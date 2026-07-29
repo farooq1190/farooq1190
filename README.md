@@ -1,57 +1,54 @@
 # Hi, I'm Mohammad Farooq 👋
+### Data-Driven Backend Engineer | Python • Django • Flask • REST APIs • PostgreSQL
 
-### Python Backend Developer | Flask · REST APIs · PostgreSQL · JWT
-
-I'm a backend developer transitioning from 5+ years in digital marketing 
-and tech consulting. I build API-driven backend services with real business 
-context behind every line of code.
+I am a Python Backend Developer who brings a unique edge to engineering. Having spent 5+ years in digital marketing managing up to $50K/month budgets, I don't just write technically sound code—I build API-driven backend architectures designed to solve real-world business, product, and growth challenges.
 
 ---
 
-### 🚀 What I'm working with
+### 🚀 Technical Arsenal
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=flat&logo=JSON%20web%20tokens)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat&logo=railway&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazon-aws&logoColor=white)
-
----
-
-### 📌 Featured Project
-
-**Campaign Analytics API** — [Live Demo](https://campaign-api-production-ade3.up.railway.app) · [Source Code](https://github.com/farooq1190/campaign-api)
-
-A fully authenticated REST API for managing digital marketing campaigns.
-
-- 🔐 JWT authentication with bcrypt password hashing
-- 🗄️ PostgreSQL database with user ownership and foreign key relationships  
-- 📊 Real marketing KPIs calculated automatically — CTR, CPL, ROAS
-- ☁️ Deployed on Railway with gunicorn production server
-- 🏗️ Clean structure — models, services, utils, routes
-
-**Tech:** Python · Flask · SQLAlchemy · PostgreSQL · JWT · REST APIs
+- **Languages:** Python (Intermediate), SQL (Intermediate)
+- **Frameworks:** Django, Django REST Framework (DRF), Flask, SQLAlchemy
+- **Databases & Cache:** PostgreSQL, Redis, SQLite, Database Design (Indexing & Joins)
+- **Auth & Security:** JWT (Simple JWT, Flask-JWT-Extended), bcrypt, Env Security
+- **DevOps & Tools:** Docker, Git/GitHub, Postman, Railway, AWS (Beginner)
+- **Concepts & Architecture:** OOP, MVC/MVT, Asynchronous Task Queues, API Performance Optimization
 
 ---
 
-### 💼 Background
+### 🛠️ Featured Production-Ready Projects
 
-Before coding, I spent 5+ years managing digital marketing campaigns 
-with budgets up to $50K/month, delivering 3–5x ROAS for clients across 
-e-commerce, real estate, and tech consulting. That business experience 
-makes my code more useful — not just technically correct.
-
----
-
-### 📫 Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/farooq11)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:fkfarooqkhan1190@gmail.com)
+#### 📊 Campaign Analytics API
+A production-ready REST API built from scratch featuring fully authenticated CRUD endpoints to securely manage and automate digital marketing metrics.
+- **Automated KPIs:** Built custom database services to automatically compute and track marketing KPIs, including **CTR, CPL, and ROAS**.
+- **Secure Infrastructure:** Enforced JWT authentication, bcrypt password hashing, and clean separation of concerns across routes and models.
+- **Deployment:** Live on Railway cloud using a gunicorn production server with secure environment variable mapping.
+- **Tech Stack:** Python, Flask, SQLAlchemy, PostgreSQL, JWT, Railway.
+- 🔗 [Live API Demo](https://railway.app) | 📂 [Source Code](https://github.com)
 
 ---
 
-### 📊 GitHub Stats
+### 💼 Why My Background Matters for Engineering Teams
 
-![Farooq's GitHub Stats](https://github-readme-stats.vercel.app/api?username=farooq1190&show_icons=true&theme=dark&hide_border=true)
+Before pivoting into software engineering, I specialised in data-driven growth. I scaled e-commerce brands, automated lead workflows via HubSpot/Zapier APIs, and delivered 3x to 5x ROAS for international clients. 
+
+This means **I understand your business goals**. I design database schemas with the business logic in mind, I build APIs that frontend teams love to integrate with, and I build for scale.
+
+---
+
+### 📈 Current Learning Focus
+- Advanced system design patterns (Microservices & Caching layers).
+- Enhancing test suites using **pytest** to target >85% code coverage.
+
+---
+
+### 📫 Connect With Me
+
+- **LinkedIn:** [://linkedin.com](https://://linkedin.com)
+- **Email:** fkfarooqkhan1190@gmail.com
+- **Portfolio Sandbox:** [campaign-api-production-ade3.up.railway.app](https://railway.app)
+
+---
+<p align="center">
+  <img src="https://vercel.app" alt="Farooq's GitHub Stats" />
+</p>
