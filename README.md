@@ -7,12 +7,12 @@ I am a Python Backend Developer who brings a unique edge to engineering. Having 
 
 ### 🚀 Technical Arsenal
 
-- **Languages:** Python (Intermediate), SQL (Intermediate)
+- **Languages:** Python, SQL 
 - **Frameworks:** Django, Django REST Framework (DRF), Flask, SQLAlchemy
 - **Databases & Cache:** PostgreSQL, Redis, SQLite, Database Design (Indexing & Joins)
 - **Auth & Security:** JWT (Simple JWT, Flask-JWT-Extended), bcrypt, Env Security
 - **DevOps & Tools:** Docker, Git/GitHub, Postman, Railway, AWS (Beginner)
-- **Concepts & Architecture:** OOP, MVC/MVT, Asynchronous Task Queues, API Performance Optimization
+- **Concepts & Architecture:** OOP, MVC/MVT, Asynchronous Task Queues, API Performance Optimisation
 
 ---
 
